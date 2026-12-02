@@ -9,7 +9,7 @@ print(type(c))
 print(type(d))
 print(type(e))
 
-full_name = "Your Full Name"  # Replace this with your full name
+full_name = "ikra vahora"  # Replace this with your full name
 
 print(full_name.upper())
 print(full_name.lower())
