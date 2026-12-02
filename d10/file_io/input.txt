@@ -1,0 +1,3 @@
+Hello Python!
+I am learning file handling.
+This is my first copy program.

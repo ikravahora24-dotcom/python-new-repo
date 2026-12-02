@@ -1,0 +1,6 @@
+file = open("my_story.txt",'w')
+file.write("python was a easy language \n")
+file.write("python was interpreted language \n")
+file.write("python was used many applications \n")
+file.close()
+print("written successfully!")

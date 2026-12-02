@@ -1,0 +1,11 @@
+file = open("input.txt","r")
+content = file.read()
+words = content.split()
+total_words = len(words)
+file.close()
+print("total number of words:",total_words)
+#with open("input.txt","r")as file:
+# content = file.read()
+# words = content.split()
+#total_words = len(words)
+# print("total number of words:",total_words)
