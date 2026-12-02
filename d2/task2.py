@@ -8,12 +8,3 @@ print(type(b))
 print(type(c))
 print(type(d))
 print(type(e))
-
-full_name = "ikra vahora"  # Replace this with your full name
-
-print(full_name.upper())
-print(full_name.lower())
-print(len(full_name))
-print(full_name[:3])
-
-
