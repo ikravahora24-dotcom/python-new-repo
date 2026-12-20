@@ -1,0 +1,47 @@
+[
+  {
+    "source": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Input\\notes.txt",
+    "destination": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Output\\Documents\\notes (2).txt",
+    "mode": "category",
+    "status": "success",
+    "operation": "move",
+    "actual_destination": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Output\\Documents\\notes (2).txt",
+    "message": "Completed"
+  },
+  {
+    "source": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Input\\photo.jpg",
+    "destination": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Output\\Images\\photo (2).jpg",
+    "mode": "category",
+    "status": "success",
+    "operation": "move",
+    "actual_destination": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Output\\Images\\photo (2).jpg",
+    "message": "Completed"
+  },
+  {
+    "source": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Input\\put_sample_file_here",
+    "destination": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Output\\Other\\put_sample_file_here (2)",
+    "mode": "category",
+    "status": "success",
+    "operation": "move",
+    "actual_destination": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Output\\Other\\put_sample_file_here (2)",
+    "message": "Completed"
+  },
+  {
+    "source": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Input\\python_code.py",
+    "destination": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Output\\Programming\\python_code (2).py",
+    "mode": "category",
+    "status": "success",
+    "operation": "move",
+    "actual_destination": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Output\\Programming\\python_code (2).py",
+    "message": "Completed"
+  },
+  {
+    "source": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Input\\report.csv",
+    "destination": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Output\\Spreadsheets\\report (2).csv",
+    "mode": "category",
+    "status": "success",
+    "operation": "move",
+    "actual_destination": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Output\\Spreadsheets\\report (2).csv",
+    "message": "Completed"
+  }
+]

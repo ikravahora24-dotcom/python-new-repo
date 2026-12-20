@@ -1,0 +1,2 @@
+﻿source,destination,actual_destination,mode,operation,status,message
+C:\Users\ikrav\Documents\python-new-repo\project\automatic_file_organizer\automatic_file_organizer\AutomaticFileOrganizer\Input\photo.jpg,C:\Users\ikrav\Documents\python-new-repo\project\automatic_file_organizer\automatic_file_organizer\AutomaticFileOrganizer\Output\Images\photo (2).jpg,C:\Users\ikrav\Documents\python-new-repo\project\automatic_file_organizer\automatic_file_organizer\AutomaticFileOrganizer\Output\Images\photo (2).jpg,category,copy,success,Completed successfully

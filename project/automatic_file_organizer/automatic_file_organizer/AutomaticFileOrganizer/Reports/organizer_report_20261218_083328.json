@@ -1,0 +1,11 @@
+[
+  {
+    "source": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Input\\photo.jpg",
+    "destination": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Output\\Images\\photo (2).jpg",
+    "mode": "category",
+    "status": "success",
+    "operation": "copy",
+    "actual_destination": "C:\\Users\\ikrav\\Documents\\python-new-repo\\project\\automatic_file_organizer\\automatic_file_organizer\\AutomaticFileOrganizer\\Output\\Images\\photo (2).jpg",
+    "message": "Completed successfully"
+  }
+]
